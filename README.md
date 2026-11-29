@@ -18,7 +18,7 @@ Please let me know if you have further questions. I am happy to answer and be tr
 ## Checkpoint 3 (set-b and set-c)
 
 1. From the same page, download set-b, set-c, `Outcomes-b.txt` and `Outcomes-c.txt` into `data/`. Extract set-c with `tar -xzf data/set-c.tar.gz -C data` (and set-b the same way if `data/set-b/` is missing).
-2. Run `pixi run --locked checkpoint3`. It loads the Checkpoint 2 model from `output/cp2_final_model.joblib` and the Checkpoint 2 out-of-fold predictions from `output/cp2_oof_predictions.csv`, and writes `output/checkpoint3.html`. It takes a few minutes.
+2. Run `pixi run --locked checkpoint3`. It loads the Checkpoint 2 model from `output/cp2_final_model.joblib` and the Checkpoint 2 predictions from `output/cp2_oof_predictions.csv`, and writes `output/checkpoint3.html`. It can take a minutes.
 3. Committed for Checkpoint 3: `output/checkpoint3.html`, `output/cp2_final_model.joblib` and `output/cp2_oof_predictions.csv`.
 
 The AI use statement is at the top of `checkpoint3.ipynb`.
